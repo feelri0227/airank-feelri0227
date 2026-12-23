@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-22T23:49:23.830Z",
+  "updated": "2026-12-23T23:43:28.528Z",
   "tools": {
     "1": {
       "score": 83,
-      "change": 3.8,
+      "change": 0,
       "sns": {
         "naver": 87,
-        "youtube": 91,
-        "google": 91,
+        "youtube": 90,
+        "google": 90,
         "github": 27
       }
     },
     "2": {
-      "score": 42,
-      "change": 27.3,
+      "score": 41,
+      "change": -2.4,
       "sns": {
         "naver": 12,
-        "youtube": 48,
-        "google": 48,
+        "youtube": 46,
+        "google": 46,
         "github": 100
       }
     },
     "3": {
-      "score": 69,
-      "change": 32.7,
+      "score": 68,
+      "change": -1.4,
       "sns": {
         "naver": 36,
-        "youtube": 89,
-        "google": 89,
-        "github": 49
+        "youtube": 87,
+        "google": 87,
+        "github": 48
       }
     },
     "4": {
@@ -43,7 +43,7 @@
     },
     "5": {
       "score": 3,
-      "change": 50,
+      "change": 0,
       "sns": {
         "naver": 0,
         "youtube": 4,
@@ -52,10 +52,10 @@
       }
     },
     "6": {
-      "score": 71,
-      "change": 26.8,
+      "score": 73,
+      "change": 2.8,
       "sns": {
-        "naver": 40,
+        "naver": 46,
         "youtube": 97,
         "google": 97,
         "github": 12
@@ -72,48 +72,48 @@
       }
     },
     "8": {
-      "score": 18,
-      "change": 5.9,
+      "score": 19,
+      "change": 5.6,
       "sns": {
         "naver": 2,
-        "youtube": 28,
-        "google": 28,
+        "youtube": 30,
+        "google": 30,
         "github": 3
       }
     },
     "9": {
-      "score": 60,
-      "change": 27.7,
+      "score": 59,
+      "change": -1.7,
       "sns": {
-        "naver": 53,
+        "naver": 49,
         "youtube": 72,
         "google": 72,
         "github": 12
       }
     },
     "10": {
-      "score": 48,
-      "change": 6.7,
+      "score": 46,
+      "change": -4.2,
       "sns": {
-        "naver": 82,
-        "youtube": 38,
-        "google": 38,
+        "naver": 80,
+        "youtube": 37,
+        "google": 37,
         "github": 1
       }
     },
     "11": {
       "score": 56,
-      "change": 3.7,
+      "change": 0,
       "sns": {
-        "naver": 30,
-        "youtube": 78,
-        "google": 78,
-        "github": 3
+        "naver": 28,
+        "youtube": 79,
+        "google": 79,
+        "github": 2
       }
     },
     "12": {
       "score": 1,
-      "change": -95.7,
+      "change": 0,
       "sns": {
         "naver": 0,
         "youtube": 2,
@@ -122,42 +122,42 @@
       }
     },
     "13": {
-      "score": 79,
-      "change": 2.6,
+      "score": 78,
+      "change": -1.3,
       "sns": {
-        "naver": 77,
+        "naver": 75,
         "youtube": 93,
         "google": 93,
         "github": 0
       }
     },
     "14": {
-      "score": 54,
-      "change": 3.8,
+      "score": 53,
+      "change": -1.9,
       "sns": {
-        "naver": 28,
-        "youtube": 76,
-        "google": 76,
+        "naver": 29,
+        "youtube": 74,
+        "google": 74,
         "github": 0
       }
     },
     "15": {
-      "score": 26,
-      "change": 4,
+      "score": 25,
+      "change": -3.8,
       "sns": {
         "naver": 9,
-        "youtube": 38,
-        "google": 38,
+        "youtube": 37,
+        "google": 37,
         "github": 0
       }
     },
     "16": {
       "score": 58,
-      "change": -1.7,
+      "change": 0,
       "sns": {
-        "naver": 36,
-        "youtube": 76,
-        "google": 76,
+        "naver": 37,
+        "youtube": 77,
+        "google": 77,
         "github": 11
       }
     },
@@ -165,25 +165,25 @@
       "score": 5,
       "change": 0,
       "sns": {
-        "naver": 8,
+        "naver": 7,
         "youtube": 4,
         "google": 4,
         "github": 0
       }
     },
     "18": {
-      "score": 21,
-      "change": 0,
+      "score": 20,
+      "change": -4.8,
       "sns": {
-        "naver": 15,
-        "youtube": 24,
-        "google": 24,
+        "naver": 16,
+        "youtube": 23,
+        "google": 23,
         "github": 18
       }
     },
     "19": {
       "score": 79,
-      "change": 1.3,
+      "change": 0,
       "sns": {
         "naver": 73,
         "youtube": 91,
@@ -243,31 +243,31 @@
     },
     "25": {
       "score": 85,
-      "change": 1.2,
+      "change": 0,
       "sns": {
-        "naver": 91,
-        "youtube": 95,
-        "google": 95,
+        "naver": 89,
+        "youtube": 97,
+        "google": 97,
         "github": 2
       }
     },
     "26": {
-      "score": 38,
-      "change": 123.5,
+      "score": 37,
+      "change": -2.6,
       "sns": {
         "naver": 12,
-        "youtube": 58,
-        "google": 58,
+        "youtube": 56,
+        "google": 56,
         "github": 0
       }
     },
     "27": {
-      "score": 80,
-      "change": 2.6,
+      "score": 81,
+      "change": 1.3,
       "sns": {
         "naver": 83,
-        "youtube": 92,
-        "google": 92,
+        "youtube": 94,
+        "google": 94,
         "github": 0
       }
     },
@@ -283,7 +283,7 @@
     },
     "29": {
       "score": 31,
-      "change": 3.3,
+      "change": 0,
       "sns": {
         "naver": 19,
         "youtube": 42,
@@ -313,37 +313,37 @@
     },
     "32": {
       "score": 56,
-      "change": 12,
+      "change": 0,
       "sns": {
-        "naver": 83,
-        "youtube": 49,
-        "google": 49,
+        "naver": 85,
+        "youtube": 48,
+        "google": 48,
         "github": 18
       }
     },
     "33": {
-      "score": 74,
-      "change": -6.3,
+      "score": 76,
+      "change": 2.7,
       "sns": {
-        "naver": 53,
-        "youtube": 87,
-        "google": 87,
+        "naver": 56,
+        "youtube": 89,
+        "google": 89,
         "github": 58
       }
     },
     "34": {
-      "score": 5,
-      "change": 0,
+      "score": 4,
+      "change": -20,
       "sns": {
         "naver": 1,
-        "youtube": 4,
-        "google": 4,
+        "youtube": 3,
+        "google": 3,
         "github": 20
       }
     },
     "35": {
       "score": 6,
-      "change": -14.3,
+      "change": 0,
       "sns": {
         "naver": 1,
         "youtube": 4,
@@ -353,9 +353,9 @@
     },
     "36": {
       "score": 80,
-      "change": 40.4,
+      "change": 0,
       "sns": {
-        "naver": 83,
+        "naver": 81,
         "youtube": 84,
         "google": 84,
         "github": 48
@@ -372,42 +372,42 @@
       }
     },
     "38": {
-      "score": 16,
-      "change": 0,
+      "score": 15,
+      "change": -6.2,
       "sns": {
-        "naver": 6,
+        "naver": 5,
         "youtube": 16,
         "google": 16,
         "github": 42
       }
     },
     "39": {
-      "score": 55,
-      "change": 5.8,
+      "score": 53,
+      "change": -3.6,
       "sns": {
         "naver": 2,
-        "youtube": 78,
-        "google": 78,
+        "youtube": 76,
+        "google": 76,
         "github": 72
       }
     },
     "40": {
-      "score": 14,
-      "change": 40,
+      "score": 13,
+      "change": -7.1,
       "sns": {
-        "naver": 4,
+        "naver": 3,
         "youtube": 15,
         "google": 15,
         "github": 35
       }
     },
     "41": {
-      "score": 69,
-      "change": 6.2,
+      "score": 66,
+      "change": -4.3,
       "sns": {
-        "naver": 66,
-        "youtube": 78,
-        "google": 78,
+        "naver": 74,
+        "youtube": 68,
+        "google": 68,
         "github": 28
       }
     },
@@ -442,12 +442,12 @@
       }
     },
     "45": {
-      "score": 66,
-      "change": 26.9,
+      "score": 69,
+      "change": 4.5,
       "sns": {
-        "naver": 23,
-        "youtube": 92,
-        "google": 92,
+        "naver": 27,
+        "youtube": 94,
+        "google": 94,
         "github": 40
       }
     },
@@ -455,29 +455,29 @@
       "score": 6,
       "change": 0,
       "sns": {
-        "naver": 2,
+        "naver": 0,
         "youtube": 2,
         "google": 2,
         "github": 45
       }
     },
     "47": {
-      "score": 75,
-      "change": 1.4,
+      "score": 74,
+      "change": -1.3,
       "sns": {
-        "naver": 42,
+        "naver": 40,
         "youtube": 89,
         "google": 89,
         "github": 88
       }
     },
     "48": {
-      "score": 74,
-      "change": 4.2,
+      "score": 71,
+      "change": -4.1,
       "sns": {
         "naver": 80,
-        "youtube": 79,
-        "google": 79,
+        "youtube": 75,
+        "google": 75,
         "github": 22
       }
     },
@@ -502,22 +502,22 @@
       }
     },
     "51": {
-      "score": 27,
-      "change": 3.8,
+      "score": 29,
+      "change": 7.4,
       "sns": {
         "naver": 0,
-        "youtube": 36,
-        "google": 36,
+        "youtube": 39,
+        "google": 39,
         "github": 58
       }
     },
     "52": {
-      "score": 67,
-      "change": 3.1,
+      "score": 70,
+      "change": 4.5,
       "sns": {
-        "naver": 74,
-        "youtube": 60,
-        "google": 60,
+        "naver": 78,
+        "youtube": 63,
+        "google": 63,
         "github": 90
       }
     },
@@ -535,19 +535,19 @@
       "score": 11,
       "change": 0,
       "sns": {
-        "naver": 22,
+        "naver": 21,
         "youtube": 0,
         "google": 0,
         "github": 42
       }
     },
     "55": {
-      "score": 75,
-      "change": 10.3,
+      "score": 73,
+      "change": -2.7,
       "sns": {
-        "naver": 26,
-        "youtube": 99,
-        "google": 99,
+        "naver": 27,
+        "youtube": 96,
+        "google": 96,
         "github": 75
       }
     },
@@ -562,48 +562,48 @@
       }
     },
     "57": {
-      "score": 64,
-      "change": 45.5,
+      "score": 62,
+      "change": -3.1,
       "sns": {
         "naver": 0,
-        "youtube": 95,
-        "google": 95,
+        "youtube": 92,
+        "google": 92,
         "github": 70
       }
     },
     "58": {
-      "score": 47,
-      "change": 38.2,
+      "score": 48,
+      "change": 2.1,
       "sns": {
         "naver": 0,
-        "youtube": 72,
-        "google": 72,
+        "youtube": 74,
+        "google": 74,
         "github": 38
       }
     },
     "59": {
-      "score": 45,
-      "change": -45.1,
+      "score": 46,
+      "change": 2.2,
       "sns": {
-        "naver": 65,
-        "youtube": 39,
-        "google": 39,
+        "naver": 68,
+        "youtube": 38,
+        "google": 38,
         "github": 25
       }
     },
     "60": {
-      "score": 11,
-      "change": 22.2,
+      "score": 12,
+      "change": 9.1,
       "sns": {
         "naver": 0,
-        "youtube": 14,
-        "google": 14,
+        "youtube": 15,
+        "google": 15,
         "github": 28
       }
     },
     "61": {
       "score": 4,
-      "change": 33.3,
+      "change": 0,
       "sns": {
         "naver": 0,
         "youtube": 1,
@@ -612,12 +612,12 @@
       }
     },
     "62": {
-      "score": 59,
-      "change": -16.9,
+      "score": 20,
+      "change": -66.1,
       "sns": {
         "naver": 12,
-        "youtube": 79,
-        "google": 79,
+        "youtube": 14,
+        "google": 14,
         "github": 78
       }
     },
@@ -642,78 +642,78 @@
       }
     },
     "65": {
-      "score": 85,
-      "change": 0,
+      "score": 84,
+      "change": -1.2,
       "sns": {
-        "naver": 81,
-        "youtube": 89,
-        "google": 89,
+        "naver": 80,
+        "youtube": 87,
+        "google": 87,
         "github": 75
       }
     },
     "66": {
       "score": 46,
-      "change": -6.1,
+      "change": 0,
       "sns": {
-        "naver": 16,
-        "youtube": 55,
-        "google": 55,
+        "naver": 18,
+        "youtube": 54,
+        "google": 54,
         "github": 80
       }
     },
     "67": {
-      "score": 37,
-      "change": -2.6,
+      "score": 38,
+      "change": 2.7,
       "sns": {
         "naver": 19,
-        "youtube": 42,
-        "google": 42,
+        "youtube": 43,
+        "google": 43,
         "github": 60
       }
     },
     "68": {
-      "score": 19,
-      "change": 5.6,
+      "score": 18,
+      "change": -5.3,
       "sns": {
-        "naver": 17,
-        "youtube": 7,
-        "google": 7,
+        "naver": 18,
+        "youtube": 6,
+        "google": 6,
         "github": 92
       }
     },
     "69": {
-      "score": 81,
-      "change": -2.4,
+      "score": 80,
+      "change": -1.2,
       "sns": {
-        "naver": 71,
-        "youtube": 90,
-        "google": 90,
+        "naver": 70,
+        "youtube": 89,
+        "google": 89,
         "github": 55
       }
     },
     "70": {
-      "score": 17,
-      "change": 0,
+      "score": 16,
+      "change": -5.9,
       "sns": {
-        "naver": 43,
+        "naver": 42,
         "youtube": 1,
         "google": 1,
         "github": 30
       }
     },
     "71": {
-      "score": 79,
-      "change": -1.2,
+      "score": 86,
+      "change": 8.9,
       "sns": {
         "naver": 70,
-        "youtube": 89,
-        "google": 89,
+        "youtube": 100,
+        "google": 100,
         "github": 50
       }
     },
     "72": {
       "score": 27,
-      "change": -3.6,
+      "change": 0,
       "sns": {
         "naver": 13,
         "youtube": 33,
@@ -722,32 +722,32 @@
       }
     },
     "73": {
-      "score": 64,
-      "change": 1180,
+      "score": 5,
+      "change": -92.2,
       "sns": {
         "naver": 0,
-        "youtube": 100,
-        "google": 100,
+        "youtube": 1,
+        "google": 1,
         "github": 42
       }
     },
     "74": {
       "score": 40,
-      "change": 2.6,
+      "change": 0,
       "sns": {
         "naver": 21,
-        "youtube": 51,
-        "google": 51,
+        "youtube": 50,
+        "google": 50,
         "github": 35
       }
     },
     "75": {
-      "score": 55,
-      "change": 223.5,
+      "score": 25,
+      "change": -54.5,
       "sns": {
-        "naver": 41,
-        "youtube": 66,
-        "google": 66,
+        "naver": 68,
+        "youtube": 3,
+        "google": 3,
         "github": 28
       }
     },
@@ -762,12 +762,12 @@
       }
     },
     "77": {
-      "score": 8,
-      "change": -88.1,
+      "score": 67,
+      "change": 737.5,
       "sns": {
-        "naver": 11,
-        "youtube": 1,
-        "google": 1,
+        "naver": 10,
+        "youtube": 100,
+        "google": 100,
         "github": 40
       }
     },
@@ -782,72 +782,72 @@
       }
     },
     "79": {
-      "score": 7,
-      "change": 0,
+      "score": 8,
+      "change": 14.3,
       "sns": {
         "naver": 0,
-        "youtube": 0,
-        "google": 0,
+        "youtube": 1,
+        "google": 1,
         "github": 72
       }
     },
     "80": {
       "score": 78,
-      "change": 2.6,
+      "change": 0,
       "sns": {
-        "naver": 80,
-        "youtube": 82,
-        "google": 82,
+        "naver": 86,
+        "youtube": 79,
+        "google": 79,
         "github": 50
       }
     },
     "81": {
-      "score": 11,
-      "change": 10,
+      "score": 10,
+      "change": -9.1,
       "sns": {
         "naver": 10,
-        "youtube": 3,
-        "google": 3,
+        "youtube": 2,
+        "google": 2,
         "github": 62
       }
     },
     "82": {
-      "score": 16,
-      "change": 14.3,
+      "score": 14,
+      "change": -12.5,
       "sns": {
         "naver": 9,
-        "youtube": 12,
-        "google": 12,
+        "youtube": 8,
+        "google": 8,
         "github": 62
       }
     },
     "83": {
-      "score": 68,
-      "change": 21.4,
+      "score": 53,
+      "change": -22.1,
       "sns": {
-        "naver": 19,
-        "youtube": 96,
-        "google": 96,
+        "naver": 17,
+        "youtube": 72,
+        "google": 72,
         "github": 42
       }
     },
     "84": {
-      "score": 52,
-      "change": -1.9,
+      "score": 49,
+      "change": -5.8,
       "sns": {
         "naver": 0,
-        "youtube": 80,
-        "google": 80,
+        "youtube": 75,
+        "google": 75,
         "github": 40
       }
     },
     "85": {
-      "score": 55,
-      "change": 14.6,
+      "score": 42,
+      "change": -23.6,
       "sns": {
-        "naver": 61,
-        "youtube": 52,
-        "google": 52,
+        "naver": 56,
+        "youtube": 33,
+        "google": 33,
         "github": 58
       }
     },
@@ -862,10 +862,10 @@
       }
     },
     "87": {
-      "score": 86,
-      "change": 8.9,
+      "score": 85,
+      "change": -1.2,
       "sns": {
-        "naver": 77,
+        "naver": 74,
         "youtube": 100,
         "google": 100,
         "github": 32
@@ -903,7 +903,7 @@
     },
     "91": {
       "score": 8,
-      "change": -87.5,
+      "change": 0,
       "sns": {
         "naver": 0,
         "youtube": 7,
@@ -912,38 +912,38 @@
       }
     },
     "92": {
-      "score": 12,
-      "change": 20,
+      "score": 11,
+      "change": -8.3,
       "sns": {
         "naver": 0,
-        "youtube": 14,
-        "google": 14,
+        "youtube": 13,
+        "google": 13,
         "github": 35
       }
     },
     "93": {
-      "score": 25,
-      "change": 13.6,
+      "score": 40,
+      "change": 60,
       "sns": {
-        "naver": 0,
-        "youtube": 32,
-        "google": 32,
+        "naver": 50,
+        "youtube": 33,
+        "google": 33,
         "github": 55
       }
     },
     "94": {
-      "score": 59,
-      "change": 1.7,
+      "score": 63,
+      "change": 6.8,
       "sns": {
         "naver": 0,
-        "youtube": 93,
-        "google": 93,
+        "youtube": 100,
+        "google": 100,
         "github": 30
       }
     },
     "95": {
       "score": 46,
-      "change": 7,
+      "change": 0,
       "sns": {
         "naver": 100,
         "youtube": 20,
@@ -962,10 +962,10 @@
       }
     },
     "97": {
-      "score": 84,
-      "change": 2.4,
+      "score": 83,
+      "change": -1.2,
       "sns": {
-        "naver": 80,
+        "naver": 78,
         "youtube": 93,
         "google": 93,
         "github": 38
@@ -1002,18 +1002,18 @@
       }
     },
     "101": {
-      "score": 69,
-      "change": 43.8,
+      "score": 71,
+      "change": 2.9,
       "sns": {
-        "naver": 37,
-        "youtube": 91,
-        "google": 91,
+        "naver": 42,
+        "youtube": 92,
+        "google": 92,
         "github": 35
       }
     },
     "102": {
       "score": 9,
-      "change": 28.6,
+      "change": 0,
       "sns": {
         "naver": 1,
         "youtube": 11,
@@ -1022,12 +1022,12 @@
       }
     },
     "103": {
-      "score": 86,
-      "change": 0,
+      "score": 87,
+      "change": 1.2,
       "sns": {
-        "naver": 77,
-        "youtube": 98,
-        "google": 98,
+        "naver": 84,
+        "youtube": 96,
+        "google": 96,
         "github": 45
       }
     },
@@ -1042,18 +1042,18 @@
       }
     },
     "105": {
-      "score": 4,
-      "change": 0,
+      "score": 3,
+      "change": -25,
       "sns": {
         "naver": 0,
-        "youtube": 4,
-        "google": 4,
+        "youtube": 3,
+        "google": 3,
         "github": 15
       }
     },
     "106": {
       "score": 51,
-      "change": 37.8,
+      "change": 0,
       "sns": {
         "naver": 0,
         "youtube": 82,
@@ -1083,7 +1083,7 @@
     },
     "109": {
       "score": 3,
-      "change": 50,
+      "change": 0,
       "sns": {
         "naver": 0,
         "youtube": 2,
@@ -1092,20 +1092,20 @@
       }
     },
     "110": {
-      "score": 75,
-      "change": 2.7,
+      "score": 73,
+      "change": -2.7,
       "sns": {
-        "naver": 60,
-        "youtube": 91,
-        "google": 91,
+        "naver": 58,
+        "youtube": 89,
+        "google": 89,
         "github": 25
       }
     },
     "111": {
-      "score": 8,
-      "change": 0,
+      "score": 9,
+      "change": 12.5,
       "sns": {
-        "naver": 11,
+        "naver": 14,
         "youtube": 6,
         "google": 6,
         "github": 10
@@ -1122,22 +1122,22 @@
       }
     },
     "113": {
-      "score": 58,
-      "change": 3.6,
+      "score": 60,
+      "change": 3.4,
       "sns": {
-        "naver": 8,
-        "youtube": 90,
-        "google": 90,
+        "naver": 10,
+        "youtube": 93,
+        "google": 93,
         "github": 15
       }
     },
     "114": {
-      "score": 64,
-      "change": -15.8,
+      "score": 80,
+      "change": 25,
       "sns": {
-        "naver": 58,
-        "youtube": 76,
-        "google": 76,
+        "naver": 62,
+        "youtube": 100,
+        "google": 100,
         "github": 12
       }
     },
@@ -1162,42 +1162,42 @@
       }
     },
     "117": {
-      "score": 54,
-      "change": 5.9,
+      "score": 53,
+      "change": -1.9,
       "sns": {
-        "naver": 16,
-        "youtube": 81,
-        "google": 81,
+        "naver": 15,
+        "youtube": 80,
+        "google": 80,
         "github": 8
       }
     },
     "118": {
-      "score": 17,
-      "change": 6.3,
+      "score": 16,
+      "change": -5.9,
       "sns": {
         "naver": 0,
-        "youtube": 25,
-        "google": 25,
+        "youtube": 24,
+        "google": 24,
         "github": 15
       }
     },
     "119": {
-      "score": 71,
-      "change": -1.4,
+      "score": 75,
+      "change": 5.6,
       "sns": {
-        "naver": 78,
-        "youtube": 78,
-        "google": 78,
+        "naver": 77,
+        "youtube": 85,
+        "google": 85,
         "github": 8
       }
     },
     "120": {
       "score": 16,
-      "change": 6.7,
+      "change": 0,
       "sns": {
         "naver": 4,
-        "youtube": 24,
-        "google": 24,
+        "youtube": 23,
+        "google": 23,
         "github": 8
       }
     },
@@ -1212,22 +1212,22 @@
       }
     },
     "122": {
-      "score": 67,
-      "change": -17.3,
+      "score": 63,
+      "change": -6,
       "sns": {
         "naver": 100,
-        "youtube": 61,
-        "google": 61,
+        "youtube": 54,
+        "google": 54,
         "github": 8
       }
     },
     "123": {
-      "score": 53,
-      "change": 6,
+      "score": 52,
+      "change": -1.9,
       "sns": {
         "naver": 0,
-        "youtube": 85,
-        "google": 85,
+        "youtube": 84,
+        "google": 84,
         "github": 18
       }
     },
@@ -1253,51 +1253,51 @@
     },
     "126": {
       "score": 82,
-      "change": 1.2,
+      "change": 0,
       "sns": {
-        "naver": 77,
-        "youtube": 96,
-        "google": 96,
+        "naver": 78,
+        "youtube": 95,
+        "google": 95,
         "github": 18
       }
     },
     "127": {
-      "score": 3,
-      "change": -76.9,
+      "score": 6,
+      "change": 100,
       "sns": {
-        "naver": 0,
+        "naver": 10,
         "youtube": 2,
         "google": 2,
         "github": 20
       }
     },
     "128": {
-      "score": 58,
-      "change": -3.3,
+      "score": 57,
+      "change": -1.7,
       "sns": {
-        "naver": 51,
-        "youtube": 69,
-        "google": 69,
+        "naver": 44,
+        "youtube": 71,
+        "google": 71,
         "github": 15
       }
     },
     "129": {
-      "score": 22,
-      "change": -4.3,
+      "score": 24,
+      "change": 9.1,
       "sns": {
         "naver": 0,
-        "youtube": 31,
-        "google": 31,
+        "youtube": 33,
+        "google": 33,
         "github": 38
       }
     },
     "130": {
-      "score": 58,
-      "change": -1.7,
+      "score": 56,
+      "change": -3.4,
       "sns": {
         "naver": 55,
-        "youtube": 65,
-        "google": 65,
+        "youtube": 62,
+        "google": 62,
         "github": 28
       }
     },
@@ -1325,19 +1325,19 @@
       "score": 4,
       "change": 0,
       "sns": {
-        "naver": 5,
+        "naver": 6,
         "youtube": 1,
         "google": 1,
         "github": 18
       }
     },
     "134": {
-      "score": 82,
-      "change": 0,
+      "score": 83,
+      "change": 1.2,
       "sns": {
-        "naver": 80,
-        "youtube": 93,
-        "google": 93,
+        "naver": 82,
+        "youtube": 94,
+        "google": 94,
         "github": 22
       }
     },
@@ -1352,12 +1352,12 @@
       }
     },
     "136": {
-      "score": 47,
-      "change": -6,
+      "score": 53,
+      "change": 12.8,
       "sns": {
-        "naver": 9,
-        "youtube": 69,
-        "google": 69,
+        "naver": 11,
+        "youtube": 79,
+        "google": 79,
         "github": 25
       }
     },
@@ -1393,21 +1393,21 @@
     },
     "140": {
       "score": 82,
-      "change": 22.4,
+      "change": 0,
       "sns": {
         "naver": 80,
-        "youtube": 95,
-        "google": 95,
+        "youtube": 94,
+        "google": 94,
         "github": 12
       }
     },
     "141": {
-      "score": 14,
-      "change": 7.7,
+      "score": 12,
+      "change": -14.3,
       "sns": {
-        "naver": 20,
-        "youtube": 10,
-        "google": 10,
+        "naver": 18,
+        "youtube": 8,
+        "google": 8,
         "github": 15
       }
     },
@@ -1426,48 +1426,48 @@
       "change": 0,
       "sns": {
         "naver": 0,
-        "youtube": 2,
-        "google": 2,
+        "youtube": 1,
+        "google": 1,
         "github": 12
       }
     },
     "144": {
-      "score": 70,
-      "change": -2.8,
+      "score": 68,
+      "change": -2.9,
       "sns": {
         "naver": 71,
-        "youtube": 79,
-        "google": 79,
+        "youtube": 75,
+        "google": 75,
         "github": 12
       }
     },
     "145": {
-      "score": 22,
-      "change": 4.8,
+      "score": 20,
+      "change": -9.1,
       "sns": {
         "naver": 10,
-        "youtube": 28,
-        "google": 28,
+        "youtube": 26,
+        "google": 26,
         "github": 18
       }
     },
     "146": {
-      "score": 46,
-      "change": 4.5,
+      "score": 44,
+      "change": -4.3,
       "sns": {
         "naver": 86,
-        "youtube": 30,
-        "google": 30,
+        "youtube": 26,
+        "google": 26,
         "github": 22
       }
     },
     "147": {
-      "score": 77,
-      "change": 2.7,
+      "score": 79,
+      "change": 2.6,
       "sns": {
-        "naver": 80,
-        "youtube": 85,
-        "google": 85,
+        "naver": 79,
+        "youtube": 89,
+        "google": 89,
         "github": 18
       }
     },
@@ -1482,42 +1482,42 @@
       }
     },
     "149": {
-      "score": 18,
-      "change": 0,
+      "score": 19,
+      "change": 5.6,
       "sns": {
         "naver": 21,
-        "youtube": 17,
-        "google": 17,
+        "youtube": 18,
+        "google": 18,
         "github": 18
       }
     },
     "150": {
-      "score": 11,
-      "change": 22.2,
+      "score": 2,
+      "change": -81.8,
       "sns": {
         "naver": 0,
-        "youtube": 14,
-        "google": 14,
+        "youtube": 0,
+        "google": 0,
         "github": 22
       }
     },
     "151": {
-      "score": 32,
-      "change": -5.9,
+      "score": 33,
+      "change": 3.1,
       "sns": {
         "naver": 5,
-        "youtube": 42,
-        "google": 42,
+        "youtube": 43,
+        "google": 43,
         "github": 55
       }
     },
     "152": {
-      "score": 90,
-      "change": 130.8,
+      "score": 38,
+      "change": -57.8,
       "sns": {
-        "naver": 81,
-        "youtube": 100,
-        "google": 100,
+        "naver": 80,
+        "youtube": 15,
+        "google": 15,
         "github": 52
       }
     },
@@ -1556,8 +1556,8 @@
       "change": 0,
       "sns": {
         "naver": 3,
-        "youtube": 21,
-        "google": 21,
+        "youtube": 20,
+        "google": 20,
         "github": 78
       }
     },
@@ -1573,27 +1573,27 @@
     },
     "158": {
       "score": 43,
-      "change": -4.4,
+      "change": 0,
       "sns": {
-        "naver": 43,
+        "naver": 44,
         "youtube": 36,
         "google": 36,
         "github": 82
       }
     },
     "159": {
-      "score": 71,
-      "change": -7.8,
+      "score": 74,
+      "change": 4.2,
       "sns": {
-        "naver": 80,
-        "youtube": 71,
-        "google": 71,
+        "naver": 79,
+        "youtube": 76,
+        "google": 76,
         "github": 48
       }
     },
     "160": {
       "score": 58,
-      "change": -3.3,
+      "change": 0,
       "sns": {
         "naver": 10,
         "youtube": 77,
@@ -1602,22 +1602,22 @@
       }
     },
     "161": {
-      "score": 49,
-      "change": -2,
+      "score": 60,
+      "change": 22.4,
       "sns": {
-        "naver": 32,
-        "youtube": 57,
-        "google": 57,
+        "naver": 29,
+        "youtube": 77,
+        "google": 77,
         "github": 52
       }
     },
     "162": {
-      "score": 75,
-      "change": 5.6,
+      "score": 74,
+      "change": -1.3,
       "sns": {
-        "naver": 41,
-        "youtube": 96,
-        "google": 96,
+        "naver": 42,
+        "youtube": 93,
+        "google": 93,
         "github": 55
       }
     },
@@ -1632,10 +1632,10 @@
       }
     },
     "164": {
-      "score": 26,
-      "change": 0,
+      "score": 28,
+      "change": 7.7,
       "sns": {
-        "naver": 80,
+        "naver": 86,
         "youtube": 3,
         "google": 3,
         "github": 4
@@ -1645,7 +1645,7 @@
       "score": 2,
       "change": 0,
       "sns": {
-        "naver": 5,
+        "naver": 6,
         "youtube": 0,
         "google": 0,
         "github": 0
@@ -1653,17 +1653,17 @@
     },
     "166": {
       "score": 19,
-      "change": 35.7,
+      "change": 0,
       "sns": {
         "naver": 0,
-        "youtube": 31,
-        "google": 31,
+        "youtube": 32,
+        "google": 32,
         "github": 0
       }
     },
     "167": {
       "score": 12,
-      "change": 20,
+      "change": 0,
       "sns": {
         "naver": 0,
         "youtube": 20,
@@ -1672,40 +1672,40 @@
       }
     },
     "168": {
-      "score": 49,
-      "change": 16.7,
+      "score": 50,
+      "change": 2,
       "sns": {
         "naver": 0,
-        "youtube": 82,
-        "google": 82,
+        "youtube": 84,
+        "google": 84,
         "github": 0
       }
     },
     "169": {
-      "score": 38,
-      "change": 2.7,
+      "score": 9,
+      "change": -76.3,
       "sns": {
-        "naver": 100,
-        "youtube": 14,
-        "google": 14,
+        "naver": 0,
+        "youtube": 15,
+        "google": 15,
         "github": 0
       }
     },
     "170": {
-      "score": 29,
-      "change": -65.1,
+      "score": 85,
+      "change": 193.1,
       "sns": {
-        "naver": 83,
-        "youtube": 6,
-        "google": 6,
+        "naver": 100,
+        "youtube": 91,
+        "google": 91,
         "github": 0
       }
     },
     "171": {
-      "score": 3,
-      "change": 0,
+      "score": 2,
+      "change": -33.3,
       "sns": {
-        "naver": 8,
+        "naver": 6,
         "youtube": 1,
         "google": 1,
         "github": 0
@@ -1713,9 +1713,9 @@
     },
     "172": {
       "score": 8,
-      "change": 14.3,
+      "change": 0,
       "sns": {
-        "naver": 11,
+        "naver": 12,
         "youtube": 7,
         "google": 7,
         "github": 0
@@ -1723,11 +1723,11 @@
     },
     "173": {
       "score": 81,
-      "change": -2.4,
+      "change": 0,
       "sns": {
-        "naver": 74,
-        "youtube": 97,
-        "google": 97,
+        "naver": 69,
+        "youtube": 100,
+        "google": 100,
         "github": 6
       }
     },
@@ -1745,7 +1745,7 @@
       "score": 8,
       "change": 0,
       "sns": {
-        "naver": 7,
+        "naver": 8,
         "youtube": 9,
         "google": 9,
         "github": 0
@@ -1753,51 +1753,51 @@
     },
     "176": {
       "score": 68,
-      "change": 1.5,
+      "change": 0,
       "sns": {
         "naver": 70,
-        "youtube": 79,
-        "google": 79,
+        "youtube": 78,
+        "google": 78,
         "github": 0
       }
     },
     "177": {
       "score": 63,
-      "change": 5,
+      "change": 0,
       "sns": {
-        "naver": 14,
-        "youtube": 98,
-        "google": 98,
+        "naver": 15,
+        "youtube": 97,
+        "google": 97,
         "github": 1
       }
     },
     "178": {
-      "score": 53,
-      "change": 3.9,
+      "score": 52,
+      "change": -1.9,
       "sns": {
-        "naver": 18,
-        "youtube": 80,
-        "google": 80,
+        "naver": 17,
+        "youtube": 78,
+        "google": 78,
         "github": 0
       }
     },
     "179": {
-      "score": 60,
-      "change": 1900,
+      "score": 4,
+      "change": -93.3,
       "sns": {
         "naver": 0,
-        "youtube": 100,
-        "google": 100,
+        "youtube": 6,
+        "google": 6,
         "github": 0
       }
     },
     "180": {
-      "score": 31,
-      "change": 6.9,
+      "score": 30,
+      "change": -3.2,
       "sns": {
         "naver": 16,
-        "youtube": 43,
-        "google": 43,
+        "youtube": 42,
+        "google": 42,
         "github": 0
       }
     },
@@ -1832,28 +1832,28 @@
       }
     },
     "184": {
-      "score": 7,
-      "change": 133.3,
+      "score": 5,
+      "change": -28.6,
       "sns": {
-        "naver": 9,
-        "youtube": 7,
-        "google": 7,
+        "naver": 15,
+        "youtube": 0,
+        "google": 0,
         "github": 0
       }
     },
     "185": {
       "score": 80,
-      "change": -2.4,
+      "change": 0,
       "sns": {
-        "naver": 79,
-        "youtube": 92,
-        "google": 92,
+        "naver": 78,
+        "youtube": 93,
+        "google": 93,
         "github": 12
       }
     },
     "186": {
       "score": 12,
-      "change": -81,
+      "change": 0,
       "sns": {
         "naver": 9,
         "youtube": 16,
@@ -1882,32 +1882,32 @@
       }
     },
     "189": {
-      "score": 31,
-      "change": 0,
+      "score": 34,
+      "change": 9.7,
       "sns": {
-        "naver": 0,
-        "youtube": 52,
-        "google": 52,
+        "naver": 2,
+        "youtube": 55,
+        "google": 55,
         "github": 2
       }
     },
     "190": {
-      "score": 71,
-      "change": -4.1,
+      "score": 72,
+      "change": 1.4,
       "sns": {
-        "naver": 75,
-        "youtube": 79,
-        "google": 79,
+        "naver": 81,
+        "youtube": 77,
+        "google": 77,
         "github": 13
       }
     },
     "191": {
       "score": 66,
-      "change": 37.5,
+      "change": 0,
       "sns": {
         "naver": 73,
-        "youtube": 74,
-        "google": 74,
+        "youtube": 73,
+        "google": 73,
         "github": 0
       }
     },
@@ -1922,12 +1922,12 @@
       }
     },
     "193": {
-      "score": 54,
-      "change": -1.8,
+      "score": 57,
+      "change": 5.6,
       "sns": {
         "naver": 0,
-        "youtube": 90,
-        "google": 90,
+        "youtube": 95,
+        "google": 95,
         "github": 0
       }
     },
@@ -1952,42 +1952,42 @@
       }
     },
     "196": {
-      "score": 76,
-      "change": 0,
+      "score": 72,
+      "change": -5.3,
       "sns": {
-        "naver": 74,
-        "youtube": 89,
-        "google": 89,
+        "naver": 68,
+        "youtube": 86,
+        "google": 86,
         "github": 0
       }
     },
     "197": {
-      "score": 6,
-      "change": 20,
+      "score": 5,
+      "change": -16.7,
       "sns": {
         "naver": 0,
-        "youtube": 10,
-        "google": 10,
+        "youtube": 9,
+        "google": 9,
         "github": 0
       }
     },
     "198": {
-      "score": 54,
-      "change": 14.9,
+      "score": 47,
+      "change": -13,
       "sns": {
         "naver": 0,
-        "youtube": 90,
-        "google": 90,
+        "youtube": 78,
+        "google": 78,
         "github": 0
       }
     },
     "199": {
-      "score": 58,
-      "change": 7.4,
+      "score": 56,
+      "change": -3.4,
       "sns": {
-        "naver": 32,
-        "youtube": 81,
-        "google": 81,
+        "naver": 27,
+        "youtube": 80,
+        "google": 80,
         "github": 1
       }
     },
